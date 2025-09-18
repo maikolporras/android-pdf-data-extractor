@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.PdfTextExtractor" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize Material 3 theme if needed -->
+    </style>
+</resources>
